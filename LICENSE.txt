@@ -1,0 +1,23 @@
+Unfreezer 利用規約およびライセンス情報
+
+1. 免責事項
+本ソフトウェア「Unfreezer」はフリーソフトとして現状のまま提供されます。
+本ソフトウェアの使用または使用不能から生じるいかなる損害（データの損失・破損を含む）についても、作者は一切の責任を負いません。自己の責任においてご使用ください。
+
+2. 再配布について
+本ソフトウェアのインストーラーおよびアーカイブは、改変を行わない限り自由に再配布・転載することができます。
+
+3. サードパーティライセンス
+本ソフトウェアのアーカイブ処理エンジンには、以下のオープンソースソフトウェアが含まれています。
+
+------------------------------------------------------------
+7-Zip (7z.exe / 7z.dll)
+Copyright (C) 1999-2026 Igor Pavlov.
+License: GNU LGPL v2.1 or later + unRAR restriction
+https://www.7-zip.org/
+------------------------------------------------------------
+7-Zip-zstd (Zstandard / Brotli / LZ4 / LZ5 / Lizard)
+Copyright (C) Tino Reichardt / Meta Platforms, Inc.
+License: GNU LGPL / BSD 3-Clause License
+https://github.com/mcmilk/7-Zip-zstd
+------------------------------------------------------------
