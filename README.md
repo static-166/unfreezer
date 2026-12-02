@@ -111,4 +111,4 @@ CompressionLevel=Optimal
 
 - 本ソフトウェアの使用によって生じた損害について、作者は一切の責任を負いません。
 - 同梱の 7-Zip モジュール（`7z.exe`, `7z.dll`）は GNU LGPL および BSD ライセンス等に基づきます。
-- 詳細は**[ここから](LICENSE.txt)**
+- 詳細は[**ここから**](LICENSE.txt)
