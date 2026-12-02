@@ -1,4 +1,14 @@
-# Unfreezer
+# 目次
+
+* [Unfreezer](#unfreezer)
+* [主な特徴](#主な特徴)
+* [使い方](#使い方)
+* [インストール・セットアップ・ダウンロード](#インストールセットアップダウンロード)
+* [設定ファイル（`Unfreezer.ini`）](#設定ファイルunfreezerini)
+* [対応フォーマット一覧](#対応フォーマット一覧)
+* [動作環境](#動作環境)
+* [免責事項・ライセンス](#免責事項ライセンス)
+## Unfreezer
 
 Windows向けの軽量・高速な圧縮・解凍（アーカイバ）フリーソフトです。
 **管理者権限不要**で動作し、ドラッグ＆ドロップや右クリックメニュー、エクスプローラーの「新規作成」ウィザードから直感的にアーカイブの作成・展開ができます。
@@ -47,9 +57,14 @@ unfreezer /new "C:\TargetDir"
 
 ---
 
-## インストール・セットアップ
+## インストール・セットアップ・ダウンロード
 
-### インストーラー版（`UnfreezerSetup.exe`）
+### ダウンロード
+* **[64-bit版](https://github.com/static-166/unfreezer/releases/download/release/Unfreezer-Setup-1.0.0-x64.exe)**
+* **[ARM64版](https://github.com/static-166/unfreezer/releases/download/release/Unfreezer-Setup-1.0.0-arm64.exe)**
+* **[ヘルプ](https://github.com/static-166/unfreezer/releases/download/release/Unfreezer.chm)**
+
+### インストーラー（`UnfreezerSetup.exeなどのデバイスに合ったインストーラ`）
 1. `UnfreezerSetup.exe` を実行します（管理者権限は不要です）。
 2. インストール時に以下のオプションを選択できます。
    - 環境変数 `PATH` への追加
@@ -57,9 +72,6 @@ unfreezer /new "C:\TargetDir"
    - エクスプローラー「新規作成」へのウィザード登録
    - デスクトップアイコンの作成
 
-### ポータブル版（ZIP展開のみ）
-1. 任意のフォルダに展開します。
-2. `Unfreezer.exe` を直接ダブルクリックするとセットアップダイアログが開き、「送る」と「新規作成」メニューの登録・解除をいつでも切り替えられます。
 
 ---
 
