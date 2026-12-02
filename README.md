@@ -60,9 +60,9 @@ unfreezer /new "C:\TargetDir"
 ## インストール・セットアップ・ダウンロード
 
 ### ダウンロード
-* **[64-bit版](https://github.com/static-166/unfreezer/releases/download/release/Unfreezer-Setup-1.0.0-x64.exe)**
-* **[ARM64版](https://github.com/static-166/unfreezer/releases/download/release/Unfreezer-Setup-1.0.0-arm64.exe)**
-* **[ヘルプ](https://github.com/static-166/unfreezer/releases/download/release/Unfreezer.chm)**
+* ***[64-bit版](https://github.com/static-166/unfreezer/releases/download/release/Unfreezer-Setup-1.0.0-x64.exe)***
+* ***[ARM64版](https://github.com/static-166/unfreezer/releases/download/release/Unfreezer-Setup-1.0.0-arm64.exe)***
+* ***[ヘルプ](https://github.com/static-166/unfreezer/releases/download/release/Unfreezer.chm)***
 
 ### インストーラー（`UnfreezerSetup.exeなどのデバイスに合ったインストーラ`）
 1. `UnfreezerSetup.exe` を実行します（管理者権限は不要です）。
