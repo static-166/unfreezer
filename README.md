@@ -96,7 +96,7 @@ CompressionLevel=Optimal
 
 - **圧縮対応**: `.zip`, `.7z`, `.tar`, `.tar.gz`, `.tar.xz`, `.tar.bz2`, `.tar.zst`, `.gz`, `.xz`, `.bz2`, `.zst`, `.wim`
 - **解凍対応**: 上記すべて ＋ `.rar`, `.lzh`, `.lha`, `.tgz`, `.txz`, `.tbz2`, `.tzst`, `.br`, `.lz4`, `.lz5`, `.cab`, `.iso`, `.dmg`, `.vhd`, `.vhdx`, `.msi`, `.rpm`, `.deb`, `.apk`, `.jar` など45種類以上
-  *(※ `.zip` / `.tar` / `.tar.gz` 以外の拡張フォーマットには同梱の [`7z.exe`](7z.exe) および [`7z.exe`](7z.exe) を使用します)*
+  *(※ `.zip` / `.tar` / `.tar.gz` 以外の拡張フォーマットには同梱の [`7z.exe`](7z.exe) および [`7z.dll`](7z.dll) を使用します)*
 
 ---
 
