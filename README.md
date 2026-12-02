@@ -96,19 +96,19 @@ CompressionLevel=Optimal
 
 - **圧縮対応**: `.zip`, `.7z`, `.tar`, `.tar.gz`, `.tar.xz`, `.tar.bz2`, `.tar.zst`, `.gz`, `.xz`, `.bz2`, `.zst`, `.wim`
 - **解凍対応**: 上記すべて ＋ `.rar`, `.lzh`, `.lha`, `.tgz`, `.txz`, `.tbz2`, `.tzst`, `.br`, `.lz4`, `.lz5`, `.cab`, `.iso`, `.dmg`, `.vhd`, `.vhdx`, `.msi`, `.rpm`, `.deb`, `.apk`, `.jar` など45種類以上
-  *(※ `.zip` / `.tar` / `.tar.gz` 以外の拡張フォーマットには同梱の `7z.exe` および `7z.dll` を使用します)*
+  *(※ `.zip` / `.tar` / `.tar.gz` 以外の拡張フォーマットには同梱の [`7z.exe`](7z.exe) および [`7z.exe`](7z.exe) を使用します)*
 
 ---
 
 ## 動作環境
 
-- **OS**: Windows 10 / Windows 11 (64-bit)
-- **ランタイム**: .NET Framework 4.5 以降（Windows 10 / 11 に標準搭載）
+- **OS**: [Windows 10](https://ja.wikipedia.org/wiki/Microsoft_Windows_10) / [Windows 11 (64-bit)](https://ja.wikipedia.org/wiki/Microsoft_Windows_11)
+- **ランタイム**: [.NET Framework 4.5](https://download.microsoft.com/download/B/A/4/BA4A7E71-2906-4B2D-A0E1-80CF16844F5F/dotNetFx45_Full_setup.exe) 以降（Windows 10 / 11 に標準搭載）
 
 ---
 
 ## 免責事項・ライセンス
 
 - 本ソフトウェアの使用によって生じた損害について、作者は一切の責任を負いません。
-- 同梱の 7-Zip モジュール（`7z.exe`, `7z.dll`）は [GNU LGPL](https://www.gnu.org/licenses/lgpl-3.0.ja.html#license-text) および [BSD ライセンス](https://licenses.opensource.jp/BSD-3-Clause/BSD-3-Clause.html)等に基づきます。
+- 同梱の [7-Zip](https://www.7-zip.org/) モジュール（[`7z.exe`](7z.exe), [`7z.dll`](7z.dll)）は [GNU LGPL](https://www.gnu.org/licenses/lgpl-3.0.ja.html#license-text) および [BSD ライセンス](https://licenses.opensource.jp/BSD-3-Clause/BSD-3-Clause.html)等に基づきます。
 - 詳細は[**ここから**](LICENSE.txt)
