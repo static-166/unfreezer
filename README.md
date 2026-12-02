@@ -110,5 +110,5 @@ CompressionLevel=Optimal
 ## 免責事項・ライセンス
 
 - 本ソフトウェアの使用によって生じた損害について、作者は一切の責任を負いません。
-- 同梱の 7-Zip モジュール（`7z.exe`, `7z.dll`）は GNU LGPL および BSD ライセンス等に基づきます。
+- 同梱の 7-Zip モジュール（`7z.exe`, `7z.dll`）は [GNU LGPL](https://www.gnu.org/licenses/lgpl-3.0.ja.html#license-text) および [BSD ライセンス](https://licenses.opensource.jp/BSD-3-Clause/BSD-3-Clause.html)等に基づきます。
 - 詳細は[**ここから**](LICENSE.txt)
